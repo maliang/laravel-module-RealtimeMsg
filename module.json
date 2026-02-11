@@ -1,0 +1,23 @@
+{
+    "name": "RealtimeMsg",
+    "alias": "realtimemsg",
+    "description": "实时消息模块，提供 WebSocket 通信、会话管理、消息收发等基础能力",
+    "keywords": ["realtime", "message", "websocket", "chat", "reverb"],
+    "version": "1.0.0",
+    "type": "foundation",
+    "priority": 20,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member", "FileStorage"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\RealtimeMsg\\Providers\\RealtimeMsgServiceProvider"
+    ],
+    "files": []
+}
